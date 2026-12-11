@@ -12,9 +12,9 @@
     "uptimeYear": "99.99%",
     "time": 551,
     "timeDay": 478,
-    "timeWeek": 592,
-    "timeMonth": 606,
-    "timeYear": 554,
+    "timeWeek": 553,
+    "timeMonth": 609,
+    "timeYear": 555,
     "dailyMinutesDown": {
       "2026-02-26": 53
     }
@@ -30,13 +30,12 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.89%",
-    "time": 440,
+    "time": 451,
     "timeDay": 232,
-    "timeWeek": 326,
-    "timeMonth": 358,
-    "timeYear": 460,
+    "timeWeek": 347,
+    "timeMonth": 359,
+    "timeYear": 461,
     "dailyMinutesDown": {
-      "2025-12-11": 21,
       "2026-01-07": 27,
       "2026-01-13": 20,
       "2026-01-23": 20,
@@ -63,9 +62,9 @@
     "uptimeYear": "98.48%",
     "time": 705,
     "timeDay": 253,
-    "timeWeek": 458,
-    "timeMonth": 503,
-    "timeYear": 688,
+    "timeWeek": 485,
+    "timeMonth": 510,
+    "timeYear": 690,
     "dailyMinutesDown": {
       "2025-12-30": 48,
       "2025-12-31": 78,
@@ -152,9 +151,9 @@
     "uptimeYear": "98.72%",
     "time": 873,
     "timeDay": 166,
-    "timeWeek": 316,
-    "timeMonth": 302,
-    "timeYear": 856,
+    "timeWeek": 342,
+    "timeMonth": 306,
+    "timeYear": 859,
     "dailyMinutesDown": {
       "2026-03-20": 118,
       "2026-03-21": 162,
@@ -206,10 +205,10 @@
     "url": "smtp.ohmysmtp.com",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp-server",
-    "status": "up",
+    "status": "down",
     "uptime": "99.86%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "90.18%",
+    "uptimeDay": "99.97%",
+    "uptimeWeek": "90.17%",
     "uptimeMonth": "90.67%",
     "uptimeYear": "99.22%",
     "time": 10,
@@ -228,7 +227,8 @@
       "2026-12-01": 497,
       "2026-12-04": 126,
       "2026-12-06": 706,
-      "2026-12-07": 159
+      "2026-12-07": 159,
+      "2026-12-11": 0
     }
   }
 ]
