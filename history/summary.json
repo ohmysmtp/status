@@ -12,9 +12,9 @@
     "uptimeYear": "99.99%",
     "time": 552,
     "timeDay": 690,
-    "timeWeek": 580,
-    "timeMonth": 620,
-    "timeYear": 558,
+    "timeWeek": 607,
+    "timeMonth": 623,
+    "timeYear": 557,
     "dailyMinutesDown": {
       "2026-02-26": 53
     }
@@ -32,8 +32,8 @@
     "uptimeYear": "99.90%",
     "time": 452,
     "timeDay": 544,
-    "timeWeek": 329,
-    "timeMonth": 374,
+    "timeWeek": 363,
+    "timeMonth": 381,
     "timeYear": 462,
     "dailyMinutesDown": {
       "2026-01-07": 27,
@@ -62,9 +62,9 @@
     "uptimeYear": "98.48%",
     "time": 705,
     "timeDay": 628,
-    "timeWeek": 478,
-    "timeMonth": 539,
-    "timeYear": 691,
+    "timeWeek": 524,
+    "timeMonth": 552,
+    "timeYear": 692,
     "dailyMinutesDown": {
       "2025-12-30": 48,
       "2025-12-31": 78,
@@ -151,9 +151,9 @@
     "uptimeYear": "98.72%",
     "time": 883,
     "timeDay": 490,
-    "timeWeek": 296,
-    "timeMonth": 323,
-    "timeYear": 883,
+    "timeWeek": 320,
+    "timeMonth": 328,
+    "timeYear": 877,
     "dailyMinutesDown": {
       "2026-03-20": 118,
       "2026-03-21": 162,
@@ -205,16 +205,16 @@
     "url": "smtp.ohmysmtp.com",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp-server",
-    "status": "down",
-    "uptime": "99.78%",
-    "uptimeDay": "94.67%",
-    "uptimeWeek": "77.91%",
-    "uptimeMonth": "86.21%",
-    "uptimeYear": "98.80%",
+    "status": "up",
+    "uptime": "99.75%",
+    "uptimeDay": "28.29%",
+    "uptimeWeek": "68.43%",
+    "uptimeMonth": "84.22%",
+    "uptimeYear": "98.62%",
     "time": 10,
-    "timeDay": 0,
-    "timeWeek": 7,
-    "timeMonth": 14,
+    "timeDay": 44,
+    "timeWeek": 16,
+    "timeMonth": 16,
     "timeYear": 11,
     "dailyMinutesDown": {
       "2026-11-14": 272,
@@ -231,7 +231,8 @@
       "2026-12-11": 453,
       "2026-12-13": 993,
       "2026-12-12": 704,
-      "2026-12-15": 77
+      "2026-12-16": 589,
+      "2026-12-15": 444
     }
   }
 ]
