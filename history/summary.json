@@ -208,10 +208,10 @@
     "slug": "smtp-server",
     "status": "down",
     "uptime": "99.64%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "91.89%",
-    "uptimeMonth": "81.69%",
-    "uptimeYear": "97.98%",
+    "uptimeDay": "96.38%",
+    "uptimeWeek": "91.38%",
+    "uptimeMonth": "81.57%",
+    "uptimeYear": "97.97%",
     "time": 11,
     "timeDay": 0,
     "timeWeek": 35,
@@ -243,7 +243,7 @@
       "2026-12-23": 71,
       "2026-12-24": 246,
       "2026-12-25": 221,
-      "2026-12-29": 0
+      "2026-12-29": 52
     }
   }
 ]
