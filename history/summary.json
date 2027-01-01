@@ -204,11 +204,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp-server",
     "status": "down",
-    "uptime": "99.63%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "93.09%",
-    "uptimeMonth": "80.60%",
-    "uptimeYear": "97.89%",
+    "uptime": "99.62%",
+    "uptimeDay": "96.48%",
+    "uptimeWeek": "92.59%",
+    "uptimeMonth": "80.49%",
+    "uptimeYear": "97.88%",
     "time": 11,
     "timeDay": 32,
     "timeWeek": 31,
@@ -243,7 +243,7 @@
       "2026-12-29": 222,
       "2026-12-31": 190,
       "2026-12-30": 63,
-      "2027-01-01": 0
+      "2027-01-01": 51
     }
   }
 ]
